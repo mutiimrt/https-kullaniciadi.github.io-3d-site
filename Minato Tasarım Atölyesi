@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>3D Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>3D Platform</h1>
+    <nav>
+        <ul>
+            <li><a href="#">Ana Sayfa</a></li>
+            <li><a href="#">3D Model</a></li>
+            <li><a href="#">Tarama</a></li>
+            <li><a href="#">Satış</a></li>
+            <li><a href="#">Kategoriler</a></li>
+            <li><a href="#">Özel Sipariş</a></li>
+            <li><a href="#">Giriş / Kayıt</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>3D Modelleme, Tarama ve Baskı Hizmetleri</h2>
+    <p>Profesyonel 3D çözümler tek platformda</p>
+</section>
+
+<section class="cards">
+    <div class="card">
+        <h3>3D Modelleme</h3>
+        <p>Özel ve hazır 3D modeller oluştur.</p>
+    </div>
+    <div class="card">
+        <h3>3D Tarama</h3>
+        <p>Gerçek nesneleri dijitale aktar.</p>
+    </div>
+    <div class="card">
+        <h3>3D Baskı</h3>
+        <p>Modellerini fiziksel hale getir.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 3D Platform</p>
+</footer>
+
+</body>
+</html>
